@@ -3,6 +3,15 @@
 This app is a static Vite build (output in `dist/`) deployed as a **Cloudflare Pages**
 project named `eclipse-automa`. `wrangler.jsonc` already points Pages at `dist/`.
 
+**Status: live.** The project, first production deploy, and custom domain are set up on
+the `Amaust82@gmail.com` account:
+
+- Production: <https://eclipse-automa.pages.dev>
+- Custom domain: <https://eclipse.bgbutler.com> (proxied `CNAME → eclipse-automa.pages.dev`)
+
+To ship an update, just run `npm run deploy` (steps 1–4 below are the one-time setup that's
+already done).
+
 > These steps need Cloudflare account access and can't be run from a non-interactive
 > agent session — run them yourself in a normal terminal (they take ~2 minutes total).
 

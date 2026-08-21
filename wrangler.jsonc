@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "eclipse-automa",
+  "compatibility_date": "2026-08-21",
+  // Cloudflare Pages: serve the Vite production build in ./dist as a static site.
+  "pages_build_output_dir": "dist"
+}
